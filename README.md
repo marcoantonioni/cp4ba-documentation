@@ -4,7 +4,7 @@
 
 https://github.com/marcoantonioni/cp4ba-installations
 
-Last update 2026-09-25
+Last update 2026-12-29
 
 ---
 
@@ -124,6 +124,8 @@ Let me introduce CP4BA Chef
 - [Recipe: ADS Authoring with BAI](recipes/recipe-name-authoring-decision-ads-bai.md)
 - [Recipe: ODM Authoring](recipes/recipe-name-authoring-decision-odm.md)
 - [Recipe: ODM Authoring with BAI](recipes/recipe-name-authoring-decision-odm-bai.md)
+- [Recipe: BAW Authoring + CCx ContentAssistant](recipes/recipe-name-content-assistant.md)
+
 
 ### Runtime environments
 
